@@ -10,5 +10,16 @@ Controle de uma nave pelo espaço, em um planeta X, com lua(s) o orbitando, um c
 ***
 
 ### Os Objetos  
-* Nave: Será um objeto carregado de um arquivo, usaremos um modelo simples, de alguma fonte aberta;
-* Planeta: 
+* Nave: Será um objeto carregado de um arquivo, de alguma fonte aberta;  
+* Planeta: Também será um objeto carregado de um arquivo, de alguma fonte aberta;   
+* Estrela: Será uma esfera simples, provedora de luz.
+* Lua: Também será um objeto carregado de um arquivo (fonte aberta) e será provedora de luz (apenas para simular uma reflexão da luz da estrela e iluminar melhor o planeta);
+* Cometas: Outro objeto carregado de um arquivo, de fonte aberta, serão espalhados ao redor do planeta.
+
+***
+
+### Exigências da disciplina
+* Curva de Bézier: A lua terá uma órbita irregular, definida por uma (ou mais) curva de bézier;
+* Textura em obj: Nave, Planeta, Lua e Cometas cada um terão suas próprias texturas, todas retiradas de fontes abertas da internet (serão devidamente referenciadas nesse documento);
+* Textura em obj simples: A Estrela será uma esfera simples e receberá uma textura parecida à do Sol;
+* Shader próprio: 
