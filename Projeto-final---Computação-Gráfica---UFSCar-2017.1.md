@@ -22,4 +22,10 @@ Controle de uma nave pelo espaço, em um planeta X, com lua(s) o orbitando, um c
 * Curva de Bézier: A lua terá uma órbita irregular, definida por uma (ou mais) curva de bézier;
 * Textura em obj: Nave, Planeta, Lua e Cometas cada um terão suas próprias texturas, todas retiradas de fontes abertas da internet (serão devidamente referenciadas nesse documento);
 * Textura em obj simples: A Estrela será uma esfera simples e receberá uma textura parecida à do Sol;
-* Shader próprio: 
+* Shader próprio: A nave atirará projéteis e nesses projéteis pode ser implementado um shader próprio, pois serão formas simples;  
+<< Ou, se essa ideia falhar, pode ser implementado um cubo da morte ameaçando o planeta, para facilitar a implementação do shader >>
+* Posições da câmera: Duas ou três posições relativas em relação à nave, botão para olhar a parte de trás;
+* Interação: Movimentação da nave, talvez um sistema de tiros (sem física, projéteis em linha reta, desaparecem depois de x unidades)
+* Objeto articulado: Um projétil especial, talvez. Uma minhoca explosiva. Hahahha!
+
+<< Futuramente adicionar uma página de documentação, acompanhando cada etapa do desenvolvimento do projeto, bem como ilustrando eventuais mudanças, e uma página para referenciação e bibliografia >>
